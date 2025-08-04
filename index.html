@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <title>O mistério da floresta encantada</title>
+</head>
+<body>
+    <main>
+        <div class="passo ativo" id="passo-0">
+            <img src="cenario1.JPG" alt="">
+            <p>  Durante uma caminhada tranquila, você encontra um mapa antigo preso a uma árvore. Ele indica a localização de uma floresta encantada que guarda um segredo milenar. Você decide entrar nessa aventura.</p>
+            <button class="btn-proximo" data-proximo="1">Entrar na floresta e seguir a trilha principal</button>
+            <button class="btn-proximo" data-proximo="2">Explorar um caminho estreito e pouco visível.</button>
+        </div>
+        <div class="passo" id="passo-1">
+            <p>Na trilha principal, você encontra uma ponte quebrada sobre um riacho. Parece perigoso atravessar, mas talves seja a única forma de prosseguir.</p>
+            <button class="btn-proximo" data-proximo="3">tentar atravessar a ponte com cuidado.</button>
+            <button class="btn-proximo" data-proximo="4">voltar e tentar outro caminho.</button>
+        </div>
+        <div class="passo" id="passo-2">
+            <p>O caminho estreito leva a uma clareira iluminada. no meio da clareira, há uma estátua antiga com uma inscrição. você pode tentar decifrá-la ou seguir em frente</p>
+            <button class="btn-proximo" data-proximo="5">decifrar a inscrição da estátua</button>
+            <button class="btn-proximo" data-proximo="6">ignorar a estátua e seguir em frente</button>
+        </div>
+        <div class="passo" id="passo-3">
+            <p>Você atravessa a ponte com sucesso, mas logo encontra um enigma esculpido em uma pedra. Ele diz:'O que tem raízes
+              que ninguem vê, é mais alto que as árvores, sobe para o céu e nunca cresce? .</p>
+            <button class="btn-proximo" data-proximo="7">Montanha</button>
+        </div>
+
+        <div class="passo" id="passo-4">
+            <img src="cenario2.webp" alt="imagem voltando para casa e desitindo da aventura">
+            <p>Você decide que a aventufra está perigosa demais e retorna para casa, se perguntando o que teria acontecido
+              se tivesse continuado.</p>
+        </div>
+
+        <div class="passo" id="passo-5">
+            <p>Você decifra a inscrição, que revela um caminho secreto para a caverna escondida no coração da floresta. Agora a aventura 
+                ficou ainda mais interessante.</p>
+            <button class="btn-proximo" data-proximo="7">seguir para a caverna escondida.</button>
+        </div>
+
+        <div class="passo" id="passo-6">
+            <p>Ao seguir adiante sem decifrar a inscrição, você acaba se perdendo e decide retornar a clareira para tentar outra vez.</p>
+            <button class="btn-proximo" data-proximo="8">Voltar e tentar decifrar a inscrição</button>
+        </div>
+
+        <div class="passo" id="passo-7">
+            <p>A resposta está correta! A pedra se move e revela um túnel subterrâneo. Você segue ele, chegando ao centro da floresta encantada.</p>
+            <button class="btn-proximo" data-proximo="9">entrar no túnel</button>
+            <button class="btn-proximo" data-proximo="10">voltar ao caminho da saida</button>
+        </div>
+
+        <div class="passo" id="passo-8">
+            <p>A resposta está errada. O chão treme e a floresta começa a fechar os caminhos. Você decide voltar e tentar denovo.</p>
+            <button class="btn-proximo" data-proximo="7">tentar atravessar a ponte novamente</button>
+        </div>
+
+        <div class="passo" id="passo-9">
+            <p>Na caverna, você encontra uma porta mágica com uma opção de senha:uma frase ou um número. Qual delas 
+            você tenta?.</p>
+            <button class="btn-proximo" data-proximo="11">tentar a senha " A natureza guarda seus segredos "</button>
+        </div>
+           
+
+
+        <div class="passo" id="passo-10">
+            <p> A porta se3 abre e você descobre o coração nda floresta encantada,
+                 repleto de luzes mágicas e criaturas misteriosas. Você decide proteger esse lugar incrível e mante-lo em segredo.</p>
+            <button class="btn-proximo" data-proximo="12">Retornar e tentar o outro rio</button>
+        </div>
+
+        <div class="passo" id="passo-11">
+            <img src="cenario3.webp" alt="encontrando uma cidade maravilhosa perdida no Amazonas">
+            <p>A senha está errada. A caverna se fecha e você precisa recomeçar a sua jornada 
+            nesse lugar</p>
+        </div>
+
+        <div class="passo" id="passo-12">
+            <p>Até que você se cansa desssa grande aventura e resolve voltar para a casa 
+                descansar e voltar outro dia com mais disposição</p>
+            <button class="btn-proximo" data-proximo="11">tentar tudo de novo outro dia.</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
+
